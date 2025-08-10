@@ -1,0 +1,12 @@
+log_directory: ./logs
+vector_db_path: ./vectorstore
+git_repos:
+  - name: repo1
+    path: ./repos/repo1
+  - name: repo2
+    path: ./repos/repo2
+  - name: repo3
+    path: ./repos/repo3
+embedding_chunk_size: 500
+embedding_model: openai
+embedding_window_days: 90
